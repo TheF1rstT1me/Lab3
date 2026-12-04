@@ -68,7 +68,7 @@ y = -4 · sin³(3a) + √b / ln(b + 2)
 
 1. Склонируйте репозиторий:
    ```bash
-   git clone <ссылка на репозиторий>
+   git clone https://github.com/TheF1rstT1me/Lab3
    ```
 2. Откройте файл решения `BasicProgram3.sln` в Visual Studio.
 3. Убедитесь, что файлы `main2.jpeg` и звуковые файлы лежат рядом с исполняемым файлом
